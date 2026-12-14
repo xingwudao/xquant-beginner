@@ -475,14 +475,11 @@ AI 编程工具执行完毕后，你的 notebook 里应该出现了三因子 IC 
 
 ### 用 open-xquant 约束 Agent 的研究流程
 
-open-xquant 在 `agent/bootstrap/` 目录提供了一套量化研究专用的 Agent 约束文件：
+open-xquant 提供了一套量化研究专用的 Agent 技能（Skills），把策略构建、因子评估、回测和审计等研究流程组织成可复用的技能，帮助 Agent 按照研究规范完成任务。
 
-- **SOUL.md**：Agent 的身份和底线。最核心的约束是“不可复现 = 不可信 = 不可交易”
-- **AGENT.md**：研究 SOP，每一步都要你确认才推进
-- **TOOLS.md**：工具清单，告诉 Agent 哪些工具能用、该怎么用
-- **skill 文件**：把策略构建、因子评估、交易执行等流程写成可复用技能
+**怎么用？** 先阅读 open-xquant 的 [Human Guide](https://github.com/xingwudao/open-xquant/blob/main/docs/human-guide.md)，再让你的 Agent 按照 [Agent Guide](https://github.com/xingwudao/open-xquant/blob/main/docs/agent-guide.md) 中对应工具的说明完成配置。如果你使用的是本书介绍的 TRAE，可以参考其中的 TRAE 安装说明。
 
-**怎么用？** 先阅读 open-xquant 仓库里的 `agent/bootstrap/` 说明，再按你的 Agent 工具配置对应文件。然后你用自然语言提出研究需求，Agent 按 SOP 引导你完成。具体安装步骤见 [open-xquant 仓库](https://github.com/xingwudao/open-xquant)。
+这部分属于拓展阅读。完成本书的实验不需要额外配置这些 Agent 技能，也不需要为此升级已有的实验环境。
 
 ### 更多因子、更复杂的组合：机器学习的入口
 
